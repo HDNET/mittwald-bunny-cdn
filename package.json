@@ -91,7 +91,7 @@
     "react-is": "^19.3.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.2",
+    "@biomejs/biome": "^2.6.9",
     "@commitlint/cli": "^21.2.4",
     "@hdnet/commitlint-config": "^1.0.2",
     "@tanstack/router-cli": "^1.168.0",
