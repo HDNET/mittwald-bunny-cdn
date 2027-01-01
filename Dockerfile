@@ -1,5 +1,5 @@
 # Stage 0: Working dir
-FROM node:24.22.3-alpine AS base
+FROM node:24.24.0-alpine AS base
 WORKDIR /app
 
 # Stage 1: Dependencies
